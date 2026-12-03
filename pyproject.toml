@@ -55,7 +55,7 @@ dependencies = [
   "pillow>=9.4",
   "pydeprecate>=0.9,<0.12",
   "pyyaml>=5.3",
-  "requests>=2.26",
+  "requests>=2.34.2",
   "scipy>=1.10",
   "tqdm>=4.62.3"
 ]
